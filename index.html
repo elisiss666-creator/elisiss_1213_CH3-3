@@ -1281,16 +1281,16 @@ window.BioData={
   <script>
 window.BioQuiz={
  questions:[
-  {type:'multi',title:'公平比較兩種玉米，哪些做法對？',options:[['same','兩塊田用相同水量、土壤和害蟲數量'],['change','只改變玉米品種'],['all','把所有條件一起改掉'],['ad','只看廣告說法']],answer:['same','change'],explain:'公平比較時，盡量只改變要研究的那個條件。'},
-  {type:'order',title:'農場要供應新產品，請排好工作順序。',items:[['ask','調查害蟲問題'],['compare','比較不同品種'],['check','查安全資料並清楚標示'],['follow','供應後持續觀察']],answer:['ask','compare','check','follow'],explain:'先了解問題，再比較和檢查，供應後還要繼續觀察。'},
-  {type:'match',title:'幫三個地方配上合適的工作。',left:[['food','食品'],['medical','疫苗'],['animals','動物保育']],right:[['care','照顧棲地與生命'],['label','查安全資料與標示'],['trial','做試驗並持續觀察']],answer:{food:'label',medical:'trial',animals:'care'},explain:'不同技術要處理的問題不同。'},
-  {type:'multi',title:'疫苗研究的資料，哪些要看？',options:[['effect','有沒有保護效果'],['safe','可能有哪些不舒服'],['quality','製造品質是否合格'],['pretty','包裝是不是很漂亮']],answer:['effect','safe','quality'],explain:'效果、安全和品質都要檢查。'},
+  {type:'multi',title:'公平比較兩種玉米，哪些做法對？',options:[['same','兩塊田的水量和土壤相同'],['change','只改變兩塊田的玉米品種'],['all','兩塊田的條件全都改變'],['ad','只看廣告，不比較田裡的結果']],answer:['same','change'],explain:'公平比較時，盡量只改變要研究的那個條件。'},
+  {type:'order',title:'農場要供應新產品，請排好工作順序。',items:[['ask','調查田裡的害蟲問題'],['compare','比較田裡的不同品種'],['check','查產品的安全與標示'],['follow','觀察供應後的情況']],answer:['ask','compare','check','follow'],explain:'先了解問題，再比較和檢查，供應後還要繼續觀察。'},
+  {type:'match',title:'幫三個地方配上合適的工作。',left:[['food','食品'],['medical','疫苗'],['animals','動物保育']],right:[['care','照顧棲地和動物'],['label','查安全資料和標示'],['trial','做試驗並繼續觀察']],answer:{food:'label',medical:'trial',animals:'care'},explain:'不同技術要處理的問題不同。'},
+  {type:'multi',title:'疫苗研究的資料，哪些要看？',options:[['effect','試驗有沒有保護效果'],['safe','使用後可能有何不適'],['quality','製造品質是否穩定'],['pretty','包裝設計是否吸引人']],answer:['effect','safe','quality'],explain:'效果、安全和品質都要檢查。'},
   {type:'order',title:'疫苗從研究到使用，順序是什麼？',items:[['lab','研究室先研究'],['people','依規定做人體試驗'],['review','負責機關檢查資料'],['watch','使用後繼續記錄']],answer:['lab','people','review','watch'],explain:'必要的試驗和檢查不能跳過，使用後仍要追蹤。'},
-  {type:'multi',title:'有人接種後不舒服，哪些做法負責任？',options:[['help','協助就醫並記錄'],['study','請專業人員調查原因'],['hide','把回報藏起來'],['sure','立刻說一定是疫苗造成']],answer:['help','study'],explain:'先照顧當事人、記錄和調查；時間先後不能直接證明原因。'},
-  {type:'match',title:'幫保育站把需要和行動連起來。',left:[['home','生活空間'],['health','健康照護'],['genes','遺傳多樣性']],right:[['variety','保留不同遺傳背景'],['forest','修復棲地與水源'],['vet','請獸醫檢查並照顧']],answer:{home:'forest',health:'vet',genes:'variety'},explain:'動物數量之外，也要照顧生活環境、健康和不同遺傳背景。'},
-  {type:'multi',title:'關於複製動物，哪些話有根據？',options:[['similar','主要遺傳資訊很相近'],['experience','成長經驗可能不同'],['memory','記憶會一起複製'],['solve','只要複製就能解決棲地問題']],answer:['similar','experience'],explain:'複製不會帶回記憶，也不會自動改善動物的家。'},
+  {type:'multi',title:'有人接種後不舒服，哪些做法負責任？',options:[['help','協助就醫，記下情況'],['study','請專業人員調查原因'],['hide','先把所有回報藏起來'],['sure','馬上斷定是疫苗造成']],answer:['help','study'],explain:'先照顧當事人、記錄和調查；時間先後不能直接證明原因。'},
+  {type:'match',title:'幫保育站把需要和行動連起來。',left:[['home','生活空間'],['health','健康照護'],['genes','遺傳多樣性']],right:[['variety','保留不同遺傳背景'],['forest','修復森林與飲水處'],['vet','請獸醫檢查並照顧']],answer:{home:'forest',health:'vet',genes:'variety'},explain:'動物數量之外，也要照顧生活環境、健康和不同遺傳背景。'},
+  {type:'multi',title:'關於複製動物，哪些話有根據？',options:[['similar','主要遺傳資訊很相近'],['experience','成長的經驗可能不同'],['memory','原本的記憶也會複製'],['solve','棲地問題會自然解決']],answer:['similar','experience'],explain:'複製不會帶回記憶，也不會自動改善動物的家。'},
   {type:'order',title:'保育站收到健康警訊，先後怎麼做？',items:[['record','記錄不舒服的情況'],['vet','請獸醫檢查與照顧'],['adjust','調整經費並維護棲地'],['watch','長期追蹤族群狀況']],answer:['record','vet','adjust','watch'],explain:'先記錄、照顧眼前的動物，再安排資源和長期追蹤。'},
-  {type:'match',title:'遇到三種說法，分別該怎麼做？',left:[['ad','廣告說「絕對安全」'],['rumor','群組轉傳匿名截圖'],['question','居民有疑問']],right:[['listen','認真聽並一起查資料'],['source','找有來源與日期的資料'],['proof','查具體產品的安全證據']],answer:{ad:'proof',rumor:'source',question:'listen'},explain:'面對宣傳、傳言和疑問，都要用可以查證的資料回應。'}
+  {type:'match',title:'遇到三種說法，分別該怎麼做？',left:[['ad','廣告說「絕對安全」'],['rumor','群組轉傳匿名截圖'],['question','居民有疑問']],right:[['listen','認真聽並一起查資料'],['source','找有來源與日期的資料'],['proof','查這項產品的安全資料']],answer:{ad:'proof',rumor:'source',question:'listen'},explain:'面對宣傳、傳言和疑問，都要用可以查證的資料回應。'}
  ],
  complete(state){return !!state?.quiz?.results&&state.quiz.results.length===10},
  score(state){return this.complete(state)?state.quiz.results.filter(x=>x.correct).length*10:null},
